@@ -1,0 +1,262 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+    "pollinations": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "Pollinations.ai",
+      "options": {
+        "baseURL": "https://gen.pollinations.ai/v1",
+        "headers": {
+          "Authorization": "Bearer {file:~/.secrets/pollinations-key}"
+        }
+      },
+      "models": {
+        "openai": {
+          "name": "OpenAI GPT-5 Mini with vision",
+          "modalities": {
+            "input": ["text", "image"],
+            "output": ["text"]
+          },
+          "limit": {
+            "context": 400000,
+            "output": 65536
+          }
+        },
+        "openai-fast": {
+          "name": "OpenAI GPT-5 Nano - Ultra Fast & Affordable with tooling, vision",
+          "modalities": {
+            "input": ["text", "image"],
+            "output": ["text"]
+          },
+          "limit": {
+            "context": 400000,
+            "output": 65536
+          }
+        },
+        "qwen-coder": {
+          "name": "Qwen3 Coder 30B - Specialized for Code Generation with tooling",
+          "limit": {
+            "context": 262144,
+            "output": 16384
+          }
+        },
+        "mistral": {
+          "name": "Mistral Small 3.2 24B - Efficient & Cost-Effective with tooling",
+          "limit": {
+            "context": 131072,
+            "output": 8192
+          }
+        },
+        "openai-audio": {
+          "name": "OpenAI GPT-4o Mini Audio - Vision, Voice Input & Output",
+          "modalities": {
+            "input": ["text", "image", "audio"],
+            "output": ["audio", "text"]
+          },
+          "limit": {
+            "context": 128000,
+            "output": 32768
+          }
+        },
+        "gemini-fast": {
+          "name": "Google Gemini 2.5 Flash Lite - Ultra Fast & Cost-Effective with tooling, vision",
+          "modalities": {
+            "input": ["text", "image"],
+            "output": ["text"]
+          },
+          "limit": {
+            "context": 1048576,
+            "output": 65536
+          }
+        },
+        "deepseek": {
+          "name": "DeepSeek V3.2 - Efficient Reasoning & Agentic AI with tooling",
+          "limit": {
+            "context": 163840,
+            "output": 32768
+          }
+        },
+        "gemini-search": {
+          "name": "Google Gemini 2.5 Flash Lite - Google Search with tooling, vision",
+          "modalities": {
+            "input": ["text", "image"],
+            "output": ["text"]
+          },
+          "limit": {
+            "context": 1048576,
+            "output": 65536
+          }
+        },
+        "midijourney": {
+          "name": "MIDIjourney - AI Music Composition Assistant with tooling"
+        },
+        "claude-fast": {
+          "name": "Anthropic Claude Haiku 4.5 - Fast & Intelligent with tooling, vision",
+          "modalities": {
+            "input": ["text", "image"],
+            "output": ["text"]
+          },
+          "limit": {
+            "context": 200000,
+            "output": 32768
+          }
+        },
+        "perplexity-fast": {
+          "name": "Perplexity Sonar - Fast & Affordable with Web Search",
+          "limit": {
+            "context": 127072,
+            "output": 16384
+          }
+        },
+        "perplexity-reasoning": {
+          "name": "Perplexity Sonar Reasoning - Advanced Reasoning with Web Search",
+          "limit": {
+            "context": 128000,
+            "output": 32768
+          },
+          "variants": {
+            "high": {
+              "reasoningEffort": "high",
+              "textVerbosity": "low",
+              "reasoningSummary": "auto"
+            },
+            "low": {
+              "reasoningEffort": "low",
+              "textVerbosity": "low",
+              "reasoningSummary": "auto"
+            }
+          }
+        },
+        "kimi": {
+          "name": "Moonshot Kimi K2.5 - Flagship Agentic Model with Vision & Multi-Agent",
+          "modalities": {
+            "input": ["text", "image"],
+            "output": ["text"]
+          },
+          "limit": {
+            "context": 256000,
+            "output": 32768
+          },
+          "variants": {
+            "high": {
+              "reasoningEffort": "high",
+              "textVerbosity": "low",
+              "reasoningSummary": "auto"
+            },
+            "low": {
+              "reasoningEffort": "low",
+              "textVerbosity": "low",
+              "reasoningSummary": "auto"
+            }
+          }
+        },
+        "nova-fast": {
+          "name": "Amazon Nova Micro - Ultra Fast & Ultra Cheap with tooling",
+          "limit": {
+            "context": 128000,
+            "output": 16384
+          }
+        },
+        "glm": {
+          "name": "Z.ai GLM-5 - 744B MoE, Long Context Reasoning & Agentic Workflows",
+          "limit": {
+            "context": 198000,
+            "output": 32768
+          },
+          "variants": {
+            "high": {
+              "reasoningEffort": "high",
+              "textVerbosity": "low",
+              "reasoningSummary": "auto"
+            },
+            "low": {
+              "reasoningEffort": "low",
+              "textVerbosity": "low",
+              "reasoningSummary": "auto"
+            }
+          }
+        },
+        "minimax": {
+          "name": "MiniMax M2.5 - Coding, Agentic & Multi-Language",
+          "limit": {
+            "context": 200000,
+            "output": 32768
+          },
+          "variants": {
+            "high": {
+              "reasoningEffort": "high",
+              "textVerbosity": "low",
+              "reasoningSummary": "auto"
+            },
+            "low": {
+              "reasoningEffort": "low",
+              "textVerbosity": "low",
+              "reasoningSummary": "auto"
+            }
+          }
+        },
+        "nomnom": {
+          "name": "NomNom Web Research with Search, Scrape & Crawl with tooling",
+          "variants": {
+            "high": {
+              "reasoningEffort": "high",
+              "textVerbosity": "low",
+              "reasoningSummary": "auto"
+            },
+            "low": {
+              "reasoningEffort": "low",
+              "textVerbosity": "low",
+              "reasoningSummary": "auto"
+            }
+          }
+        },
+        "polly": {
+          "name": "Polly AI Assistant with vision, GitHub, Code Search & Web Tools",
+          "modalities": {
+            "input": ["text", "image"],
+            "output": ["text"]
+          },
+          "limit": {
+            "context": 200000,
+            "output": 32768
+          },
+          "variants": {
+            "high": {
+              "reasoningEffort": "high",
+              "textVerbosity": "low",
+              "reasoningSummary": "auto"
+            },
+            "low": {
+              "reasoningEffort": "low",
+              "textVerbosity": "low",
+              "reasoningSummary": "auto"
+            }
+          }
+        },
+        "qwen-safety": {
+          "name": "Qwen3Guard 8B - Content Safety & Moderation"
+        },
+        "step-3.5-flash": {
+          "name": "Step 3.5 Flash - Fast reasoning model"
+        },
+        "qwen-character": {
+          "name": "Qwen Character - roleplay & character chat"
+        },
+        "openai-seraphyn": {
+          "name": "GPT-5.4 - Agentic AI"
+        },
+        "claude-airforce": {
+          "name": "Claude Sonnet 4.6 - Agentic with vision",
+          "modalities": {
+            "input": ["text", "image"],
+            "output": ["text"]
+          },
+          "limit": {
+            "context": 200000,
+            "output": 32768
+          }
+        }
+      }
+    }
+  }
+}

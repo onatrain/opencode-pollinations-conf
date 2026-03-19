@@ -1,0 +1,62 @@
+"$schema" = "https://opencode.ai/config.json"
+
+[provider.pollinations]
+npm = "@ai-sdk/openai-compatible"
+name = "Pollinations.ai"
+
+[provider.pollinations.options]
+baseURL = "https://gen.pollinations.ai/v1"
+
+[provider.pollinations.options.headers]
+Authorization = "Bearer {file:~/.secrets/pollinations-key}"
+
+[mapping]
+api_description_key = "description"
+api_input_key = "input_modalities"
+api_output_key = "output_modalities"
+api_context_key = "context_length"
+
+[mapping.modalities]
+skip_if_both_default = true
+default_input = ["text"]
+default_output = ["text"]
+
+[mapping.modalities.name_suffix]
+enabled = true
+non_text_only = true
+format = " [{modalities}]"
+
+[mapping.modalities.name_transform]
+split_delimiter = " - "
+take_first_token = true
+
+[[mapping.limit_ranges]]
+max_context = 131072
+output_limit = 16384
+
+[[mapping.limit_ranges]]
+min_context_exclusive = 131072
+max_context_exclusive = 400000
+output_limit = 32768
+
+[[mapping.limit_ranges]]
+min_context = 400000
+output_limit = 65536
+
+[mapping.limit_rules]
+skip_if_no_context = true
+context_field = "context_length"
+
+[variants.reasoning]
+trigger_field = "reasoning"
+trigger_value = true
+
+[variants.reasoning.high]
+reasoningEffort = "high"
+textVerbosity = "low"
+reasoningSummary = "auto"
+
+[variants.reasoning.low]
+reasoningEffort = "low"
+textVerbosity = "low"
+reasoningSummary = "auto"

@@ -1,0 +1,317 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+    "pollinations": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "Pollinations.ai",
+      "options": {
+        "baseURL": "https://gen.pollinations.ai/v1",
+        "headers": {
+          "Authorization": "Bearer {file:~/.secrets/pollinations-key}"
+        }
+      },
+      "models": {
+        "openai": {
+          "name": "OpenAI GPT-5 Mini [image]",
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 400000,
+            "output": 65536
+          }
+        },
+        "openai-fast": {
+          "name": "OpenAI GPT-5 Nano [image]",
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 400000,
+            "output": 65536
+          }
+        },
+        "qwen-coder": {
+          "name": "Qwen3 Coder 30B",
+          "limit": {
+            "context": 262144,
+            "output": 32768
+          }
+        },
+        "mistral": {
+          "name": "Mistral Small 3.2 24B",
+          "limit": {
+            "context": 131072,
+            "output": 16384
+          }
+        },
+        "openai-audio": {
+          "name": "OpenAI GPT-4o Mini Audio [audio, image]",
+          "modalities": {
+            "input": [
+              "text",
+              "image",
+              "audio"
+            ],
+            "output": [
+              "audio",
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 128000,
+            "output": 16384
+          }
+        },
+        "gemini-fast": {
+          "name": "Google Gemini 2.5 Flash Lite [image]",
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 1048576,
+            "output": 65536
+          }
+        },
+        "deepseek": {
+          "name": "DeepSeek V3.2",
+          "limit": {
+            "context": 163840,
+            "output": 32768
+          },
+          "variants": {
+            "high": {
+              "reasoningEffort": "high",
+              "textVerbosity": "low",
+              "reasoningSummary": "auto"
+            },
+            "low": {
+              "reasoningEffort": "low",
+              "textVerbosity": "low",
+              "reasoningSummary": "auto"
+            }
+          }
+        },
+        "gemini-search": {
+          "name": "Google Gemini 2.5 Flash Lite [image]",
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 1048576,
+            "output": 65536
+          }
+        },
+        "midijourney": {
+          "name": "MIDIjourney"
+        },
+        "claude-fast": {
+          "name": "Anthropic Claude Haiku 4.5 [image]",
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 200000,
+            "output": 32768
+          }
+        },
+        "perplexity-fast": {
+          "name": "Perplexity Sonar",
+          "limit": {
+            "context": 127072,
+            "output": 16384
+          }
+        },
+        "perplexity-reasoning": {
+          "name": "Perplexity Sonar Reasoning",
+          "limit": {
+            "context": 128000,
+            "output": 16384
+          },
+          "variants": {
+            "high": {
+              "reasoningEffort": "high",
+              "textVerbosity": "low",
+              "reasoningSummary": "auto"
+            },
+            "low": {
+              "reasoningEffort": "low",
+              "textVerbosity": "low",
+              "reasoningSummary": "auto"
+            }
+          }
+        },
+        "kimi": {
+          "name": "Moonshot Kimi K2.5 [image]",
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 256000,
+            "output": 32768
+          },
+          "variants": {
+            "high": {
+              "reasoningEffort": "high",
+              "textVerbosity": "low",
+              "reasoningSummary": "auto"
+            },
+            "low": {
+              "reasoningEffort": "low",
+              "textVerbosity": "low",
+              "reasoningSummary": "auto"
+            }
+          }
+        },
+        "nova-fast": {
+          "name": "Amazon Nova Micro",
+          "limit": {
+            "context": 128000,
+            "output": 16384
+          }
+        },
+        "glm": {
+          "name": "Z.ai GLM-5",
+          "limit": {
+            "context": 198000,
+            "output": 32768
+          },
+          "variants": {
+            "high": {
+              "reasoningEffort": "high",
+              "textVerbosity": "low",
+              "reasoningSummary": "auto"
+            },
+            "low": {
+              "reasoningEffort": "low",
+              "textVerbosity": "low",
+              "reasoningSummary": "auto"
+            }
+          }
+        },
+        "minimax": {
+          "name": "MiniMax M2.5",
+          "limit": {
+            "context": 200000,
+            "output": 32768
+          },
+          "variants": {
+            "high": {
+              "reasoningEffort": "high",
+              "textVerbosity": "low",
+              "reasoningSummary": "auto"
+            },
+            "low": {
+              "reasoningEffort": "low",
+              "textVerbosity": "low",
+              "reasoningSummary": "auto"
+            }
+          }
+        },
+        "nomnom": {
+          "name": "NomNom by @Itachi-1824",
+          "variants": {
+            "high": {
+              "reasoningEffort": "high",
+              "textVerbosity": "low",
+              "reasoningSummary": "auto"
+            },
+            "low": {
+              "reasoningEffort": "low",
+              "textVerbosity": "low",
+              "reasoningSummary": "auto"
+            }
+          }
+        },
+        "polly": {
+          "name": "Polly by @Itachi-1824 [image]",
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "variants": {
+            "high": {
+              "reasoningEffort": "high",
+              "textVerbosity": "low",
+              "reasoningSummary": "auto"
+            },
+            "low": {
+              "reasoningEffort": "low",
+              "textVerbosity": "low",
+              "reasoningSummary": "auto"
+            }
+          }
+        },
+        "qwen-safety": {
+          "name": "Qwen3Guard 8B"
+        },
+        "step-3.5-flash": {
+          "name": "Step 3.5 Flash (api.airforce)"
+        },
+        "qwen-character": {
+          "name": "Qwen Character (api.airforce)"
+        },
+        "claude-airforce": {
+          "name": "Claude Sonnet 4.6 (api.airforce) [image]",
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 200000,
+            "output": 32768
+          }
+        },
+        "openai-seraphyn": {
+          "name": "GPT-5.4 (seraphyn.ai)"
+        }
+      }
+    }
+  }
+}

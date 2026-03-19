@@ -1,0 +1,531 @@
+[
+  {
+    "name": "openai",
+    "aliases": [],
+    "pricing": {
+      "currency": "pollen",
+      "promptTextTokens": "0.00000015",
+      "promptCachedTokens": "0.00000004",
+      "completionTextTokens": "0.0000006"
+    },
+    "description": "OpenAI GPT-5 Mini - Fast & Balanced",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "tools": true,
+    "context_length": 400000,
+    "is_specialized": false
+  },
+  {
+    "name": "openai-fast",
+    "aliases": [
+      "gpt-5-nano",
+      "gpt-5-nano-2025-08-07"
+    ],
+    "pricing": {
+      "currency": "pollen",
+      "promptTextTokens": "0.00000006",
+      "promptCachedTokens": "0.00000001",
+      "completionTextTokens": "0.00000044"
+    },
+    "description": "OpenAI GPT-5 Nano - Ultra Fast & Affordable",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "tools": true,
+    "context_length": 400000,
+    "is_specialized": false
+  },
+  {
+    "name": "qwen-coder",
+    "aliases": [
+      "qwen3-coder",
+      "qwen3-coder-30b-a3b-instruct"
+    ],
+    "pricing": {
+      "currency": "pollen",
+      "promptTextTokens": "0.00000006",
+      "completionTextTokens": "0.00000022"
+    },
+    "description": "Qwen3 Coder 30B - Specialized for Code Generation",
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "tools": true,
+    "context_length": 262144,
+    "is_specialized": false
+  },
+  {
+    "name": "mistral",
+    "aliases": [
+      "mistral-small",
+      "mistral-small-3.2",
+      "mistral-small-3.2-24b-instruct-2506"
+    ],
+    "pricing": {
+      "currency": "pollen",
+      "promptTextTokens": "0.0000001",
+      "completionTextTokens": "0.0000003"
+    },
+    "description": "Mistral Small 3.2 24B - Efficient & Cost-Effective",
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "tools": true,
+    "context_length": 131072,
+    "is_specialized": false
+  },
+  {
+    "name": "openai-audio",
+    "aliases": [
+      "gpt-4o-mini-audio-preview",
+      "gpt-4o-mini-audio-preview-2024-12-17"
+    ],
+    "pricing": {
+      "currency": "pollen",
+      "promptTextTokens": "0.000000165",
+      "completionTextTokens": "0.00000066",
+      "promptAudioTokens": "0.000011",
+      "completionAudioTokens": "0.000022"
+    },
+    "description": "OpenAI GPT-4o Mini Audio - Voice Input & Output",
+    "input_modalities": [
+      "text",
+      "image",
+      "audio"
+    ],
+    "output_modalities": [
+      "audio",
+      "text"
+    ],
+    "tools": true,
+    "context_length": 128000,
+    "voices": [
+      "alloy",
+      "echo",
+      "fable",
+      "onyx",
+      "nova",
+      "shimmer",
+      "coral",
+      "verse",
+      "ballad",
+      "ash",
+      "sage",
+      "amuch",
+      "dan"
+    ],
+    "is_specialized": false
+  },
+  {
+    "name": "gemini-fast",
+    "aliases": [
+      "gemini-2.5-flash-lite"
+    ],
+    "pricing": {
+      "currency": "pollen",
+      "promptTextTokens": "0.0000001",
+      "promptCachedTokens": "0.00000001",
+      "promptAudioTokens": "0.0000001",
+      "completionTextTokens": "0.0000004"
+    },
+    "description": "Google Gemini 2.5 Flash Lite - Ultra Fast & Cost-Effective",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "tools": true,
+    "context_length": 1048576,
+    "is_specialized": false
+  },
+  {
+    "name": "deepseek",
+    "aliases": [
+      "deepseek-v3",
+      "deepseek-reasoning"
+    ],
+    "pricing": {
+      "currency": "pollen",
+      "promptTextTokens": "0.00000056",
+      "promptCachedTokens": "0.00000028",
+      "completionTextTokens": "0.00000168"
+    },
+    "description": "DeepSeek V3.2 - Efficient Reasoning & Agentic AI",
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "tools": true,
+    "reasoning": true,
+    "context_length": 163840,
+    "is_specialized": false
+  },
+  {
+    "name": "gemini-search",
+    "aliases": [
+      "gemini-2.5-flash-search",
+      "gemini-2.5-flash-lite-search"
+    ],
+    "pricing": {
+      "currency": "pollen",
+      "promptTextTokens": "0.0000001",
+      "promptCachedTokens": "0.00000001",
+      "promptAudioTokens": "0.0000001",
+      "completionTextTokens": "0.0000004"
+    },
+    "description": "Gemini 2.5 Flash Lite - With Google Search",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "tools": false,
+    "context_length": 1048576,
+    "is_specialized": false
+  },
+  {
+    "name": "midijourney",
+    "aliases": [],
+    "pricing": {
+      "currency": "pollen",
+      "promptTextTokens": "0.0000022",
+      "promptCachedTokens": "0.00000055",
+      "completionTextTokens": "0.0000088"
+    },
+    "description": "MIDIjourney - AI Music Composition Assistant",
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "tools": true,
+    "is_specialized": true
+  },
+  {
+    "name": "claude-fast",
+    "aliases": [
+      "claude-haiku-4.5",
+      "claude-haiku"
+    ],
+    "pricing": {
+      "currency": "pollen",
+      "promptTextTokens": "0.000001",
+      "promptCachedTokens": "0.0000001",
+      "completionTextTokens": "0.000005"
+    },
+    "description": "Anthropic Claude Haiku 4.5 - Fast & Intelligent",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "tools": true,
+    "context_length": 200000,
+    "is_specialized": false
+  },
+  {
+    "name": "perplexity-fast",
+    "aliases": [
+      "sonar"
+    ],
+    "pricing": {
+      "currency": "pollen",
+      "promptTextTokens": "0.000001",
+      "completionTextTokens": "0.000001"
+    },
+    "description": "Perplexity Sonar - Fast & Affordable with Web Search",
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "tools": false,
+    "context_length": 127072,
+    "is_specialized": false
+  },
+  {
+    "name": "perplexity-reasoning",
+    "aliases": [
+      "sonar-reasoning",
+      "sonar-reasoning-pro"
+    ],
+    "pricing": {
+      "currency": "pollen",
+      "promptTextTokens": "0.000002",
+      "completionTextTokens": "0.000008"
+    },
+    "description": "Perplexity Sonar Reasoning - Reasoning with Web Search",
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "tools": false,
+    "reasoning": true,
+    "context_length": 128000,
+    "is_specialized": false
+  },
+  {
+    "name": "kimi",
+    "aliases": [
+      "kimi-k2.5",
+      "kimi-k2p5",
+      "kimi-reasoning",
+      "kimi-large"
+    ],
+    "pricing": {
+      "currency": "pollen",
+      "promptTextTokens": "0.0000006",
+      "promptCachedTokens": "0.0000001",
+      "completionTextTokens": "0.000003"
+    },
+    "description": "Kimi K2.5 - Agentic Model with Vision & Multi-Agent",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "tools": true,
+    "reasoning": true,
+    "context_length": 256000,
+    "is_specialized": false
+  },
+  {
+    "name": "nova-fast",
+    "aliases": [
+      "amazon-nova-micro",
+      "nova",
+      "nova-micro"
+    ],
+    "pricing": {
+      "currency": "pollen",
+      "promptTextTokens": "0.000000035",
+      "completionTextTokens": "0.00000014"
+    },
+    "description": "Amazon Nova Micro - Ultra Fast & Ultra Cheap",
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "tools": true,
+    "context_length": 128000,
+    "is_specialized": false
+  },
+  {
+    "name": "glm",
+    "aliases": [
+      "glm-5",
+      "glm-4.7",
+      "glm-4p7"
+    ],
+    "pricing": {
+      "currency": "pollen",
+      "promptTextTokens": "0.0000006",
+      "promptCachedTokens": "0.0000003",
+      "completionTextTokens": "0.0000022"
+    },
+    "description": "Z.ai GLM-5 - Long Context Reasoning & Agentic Workflows",
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "tools": true,
+    "reasoning": true,
+    "context_length": 198000,
+    "is_specialized": false
+  },
+  {
+    "name": "minimax",
+    "aliases": [
+      "minimax-m2.5",
+      "minimax-m2p5"
+    ],
+    "pricing": {
+      "currency": "pollen",
+      "promptTextTokens": "0.0000003",
+      "promptCachedTokens": "0.00000003",
+      "completionTextTokens": "0.0000012"
+    },
+    "description": "MiniMax M2.5 - Coding, Agentic & Multi-Language",
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "tools": true,
+    "reasoning": true,
+    "context_length": 200000,
+    "is_specialized": false
+  },
+  {
+    "name": "nomnom",
+    "aliases": [
+      "web-scrape",
+      "web-research"
+    ],
+    "pricing": {
+      "currency": "pollen"
+    },
+    "description": "NomNom - Web Research with Search, Scrape & Crawl",
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "tools": true,
+    "reasoning": true,
+    "is_specialized": false
+  },
+  {
+    "name": "polly",
+    "aliases": [
+      "pollinations-ai",
+      "polly-ai"
+    ],
+    "pricing": {
+      "currency": "pollen"
+    },
+    "description": "Polly - With GitHub, Code Search & Web Tools",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "tools": true,
+    "reasoning": true,
+    "is_specialized": false
+  },
+  {
+    "name": "qwen-safety",
+    "aliases": [
+      "qwen3guard-gen-8b"
+    ],
+    "pricing": {
+      "currency": "pollen",
+      "promptTextTokens": "0.00000001",
+      "completionTextTokens": "0.00000001"
+    },
+    "description": "Qwen3Guard 8B - Content Safety & Moderation",
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "is_specialized": true
+  },
+  {
+    "name": "step-3.5-flash",
+    "aliases": [
+      "step-flash",
+      "step-3.5"
+    ],
+    "pricing": {
+      "currency": "pollen",
+      "promptTextTokens": "0.00000001",
+      "completionTextTokens": "0.00000001"
+    },
+    "description": "Step 3.5 Flash - Fast reasoning model",
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "is_specialized": false
+  },
+  {
+    "name": "qwen-character",
+    "aliases": [],
+    "pricing": {
+      "currency": "pollen",
+      "promptTextTokens": "0.00000001",
+      "completionTextTokens": "0.00000001"
+    },
+    "description": "Qwen Character - Roleplay & character chat",
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "is_specialized": true
+  },
+  {
+    "name": "claude-airforce",
+    "aliases": [],
+    "pricing": {
+      "currency": "pollen",
+      "promptTextTokens": "0.000001",
+      "completionTextTokens": "0.000005"
+    },
+    "description": "Claude Sonnet 4.6 - Agentic with vision",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "tools": true,
+    "context_length": 200000,
+    "is_specialized": false
+  },
+  {
+    "name": "openai-seraphyn",
+    "aliases": [
+      "gpt-5.4-seraphyn",
+      "gpt-5.4"
+    ],
+    "pricing": {
+      "currency": "pollen",
+      "promptTextTokens": "0.00000125",
+      "completionTextTokens": "0.0000075"
+    },
+    "description": "GPT-5.4 - Agentic AI",
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "tools": true,
+    "is_specialized": false
+  }
+]
